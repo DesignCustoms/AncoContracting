@@ -5,8 +5,8 @@ import "./globals.css";
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "Anco Contracting Inc - Professional Drywall Contractors",
-  description: "Professional drywall installation, finishing, and repair services for residential and commercial projects throughout the Greater Toronto Area.",
+  title: "Anco Contracting Inc - Your Professional Drywall Team",
+  description: "Our team specializes in professional drywall installation, finishing, and repair services for residential and commercial projects throughout the Greater Toronto Area.",
   icons: {
     icon: '/logo.png',
     apple: '/logo.png',

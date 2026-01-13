@@ -35,7 +35,7 @@ export default function Hero() {
           Anco Contracting Inc
         </h1>
         <p className="text-2xl md:text-3xl text-primary-100 mb-8">
-          Professional Drywall Contractors
+          Your Professional Drywall Team
         </p>
         
         <div className="flex flex-col sm:flex-row gap-4 justify-center items-center mt-12">

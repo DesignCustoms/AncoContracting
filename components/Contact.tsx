@@ -47,7 +47,7 @@ export default function Contact() {
             </h3>
             <p className="text-gray-700 leading-relaxed mb-8">
               Whether you need drywall installation for a new build or repairs for your existing space, 
-              we&apos;re here to help. Reach out to discuss your project requirements.
+              our team is here to help. Reach out to us and let&apos;s discuss your project requirements together.
             </p>
 
             <div className="space-y-6">
@@ -179,7 +179,7 @@ export default function Contact() {
                   required
                   rows={5}
                   className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-600 focus:border-transparent outline-none transition-all resize-none"
-                  placeholder="Tell us about your project..."
+                  placeholder="Tell our team about your project..."
                 />
               </div>
 
