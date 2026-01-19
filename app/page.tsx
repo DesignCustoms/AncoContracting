@@ -1,6 +1,7 @@
 import Hero from '@/components/Hero';
 import Services from '@/components/Services';
 import WhyChooseUs from '@/components/WhyChooseUs';
+import History from '@/components/History';
 import Gallery from '@/components/Gallery';
 import Blog from '@/components/Blog';
 import FAQ from '@/components/FAQ';
@@ -15,6 +16,7 @@ export default function Home() {
       <Hero />
       <Services />
       <WhyChooseUs />
+      <History />
       <Gallery />
       <Blog />
       <FAQ />
