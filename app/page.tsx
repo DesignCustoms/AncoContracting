@@ -1,11 +1,10 @@
 import Hero from '@/components/Hero';
-import About from '@/components/About';
-import History from '@/components/History';
 import Services from '@/components/Services';
+import WhyChooseUs from '@/components/WhyChooseUs';
 import Gallery from '@/components/Gallery';
-import Testimonials from '@/components/Testimonials';
+import Blog from '@/components/Blog';
 import FAQ from '@/components/FAQ';
-import Contact from '@/components/Contact';
+import FinalCTA from '@/components/FinalCTA';
 import Navigation from '@/components/Navigation';
 import Footer from '@/components/Footer';
 
@@ -14,15 +13,15 @@ export default function Home() {
     <main className="min-h-screen">
       <Navigation />
       <Hero />
-      <About />
-      <History />
       <Services />
+      <WhyChooseUs />
       <Gallery />
-      <Testimonials />
+      <Blog />
       <FAQ />
-      <Contact />
+      <FinalCTA />
       <Footer />
     </main>
   );
 }
+
 
