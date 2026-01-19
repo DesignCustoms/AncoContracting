@@ -17,12 +17,11 @@ export default function Navigation() {
   }, []);
 
   const navLinks = [
-    { href: '#about', label: 'About' },
-    { href: '#history', label: 'History' },
+    { href: '#hero', label: 'Home' },
     { href: '#services', label: 'Services' },
     { href: '#gallery', label: 'Gallery' },
-    { href: '#testimonials', label: 'Testimonials' },
-    { href: '#contact', label: 'Contact' },
+    { href: '#blog', label: 'Blog' },
+    { href: '#faq', label: 'FAQ' },
   ];
 
   return (

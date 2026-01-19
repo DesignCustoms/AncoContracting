@@ -5,18 +5,20 @@ export default function Footer() {
 
   const navigation = {
     main: [
-      { name: 'About', href: '#about' },
-      { name: 'History', href: '#history' },
+      { name: 'Home', href: '#hero' },
       { name: 'Services', href: '#services' },
+      { name: 'Why Choose Us', href: '#' },
       { name: 'Gallery', href: '#gallery' },
-      { name: 'Testimonials', href: '#testimonials' },
-      { name: 'Contact', href: '#contact' },
+      { name: 'Blog', href: '#blog' },
+      { name: 'FAQ', href: '#faq' },
     ],
     services: [
       { name: 'Drywall Installation', href: '#services' },
       { name: 'Taping & Finishing', href: '#services' },
-      { name: 'Repairs', href: '#services' },
-      { name: 'Commercial', href: '#services' },
+      { name: 'Texture Application', href: '#services' },
+      { name: 'Drywall Repairs', href: '#services' },
+      { name: 'Commercial Projects', href: '#services' },
+      { name: 'Residential Services', href: '#services' },
     ],
   };
 
@@ -88,11 +90,13 @@ export default function Footer() {
             </div>
             <div>
               <h5 className="font-semibold mb-2">Location</h5>
-              <p className="text-gray-400">Woodbridge, ON</p>
+              <p className="text-gray-400">270 Vaughan Valley Blvd</p>
+              <p className="text-gray-400">Woodbridge, ON L4H 3C3</p>
             </div>
             <div>
               <h5 className="font-semibold mb-2">Hours</h5>
-              <p className="text-gray-400">Mon-Fri: 7AM - 5PM</p>
+              <p className="text-gray-400">Mon-Fri: 7:00 AM - 5:00 PM</p>
+              <p className="text-gray-400">Sat: By Appointment</p>
             </div>
           </div>
         </div>
