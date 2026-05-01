@@ -1,70 +1,87 @@
-'use client';
-
-import { Phone, ArrowRight, CheckCircle } from 'lucide-react';
+import { Phone, ArrowRight, CheckCircle, MapPin, Clock } from 'lucide-react';
 import Image from 'next/image';
 
 export default function FinalCTA() {
+  const features = [
+    { icon: CheckCircle, text: 'Free On-Site Estimates' },
+    { icon: CheckCircle, text: 'Licensed & Fully Insured' },
+    { icon: CheckCircle, text: 'Satisfaction Guaranteed' },
+    { icon: MapPin, text: 'All GTA Regions Served' },
+    { icon: Clock, text: 'On-Time Project Completion' },
+    { icon: CheckCircle, text: 'All Drywall Finish Levels' },
+  ];
+
   return (
-    <section className="relative py-24 overflow-hidden">
-      {/* Background Image */}
+    <section className="relative py-28 overflow-hidden">
+      {/* Background */}
       <div className="absolute inset-0">
-        <Image 
-          src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=1920&q=80"
+        <Image
+          src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=1920&q=80"
           alt="Professional Drywall Services"
           fill
           className="object-cover"
         />
-        <div className="absolute inset-0 bg-gradient-to-br from-primary-900/95 via-trust-800/95 to-primary-900/95"></div>
+        <div className="absolute inset-0 bg-gradient-to-br from-primary-950/97 via-primary-900/95 to-trust-950/96" />
       </div>
 
-      <div className="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-        <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-6">
-          Ready to Transform Your Space?
-        </h2>
-        
-        <p className="text-xl md:text-2xl text-primary-100 mb-12 max-w-3xl mx-auto">
-          Let our expert team bring your vision to life with professional drywall services you can trust
-        </p>
+      {/* Decorative border */}
+      <div className="absolute left-0 top-0 bottom-0 w-1 bg-trust-600" />
 
-        <div className="grid md:grid-cols-3 gap-6 mb-12 max-w-4xl mx-auto">
-          {[
-            'Free Quotes & Consultations',
-            'Licensed & Insured Professionals',
-            'Satisfaction Guaranteed',
-          ].map((item, index) => (
-            <div key={index} className="flex items-center justify-center gap-2 text-white">
-              <CheckCircle className="text-trust-400 flex-shrink-0" size={24} />
-              <span className="text-lg font-semibold">{item}</span>
-            </div>
-          ))}
+      <div className="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        {/* Top label */}
+        <div className="text-center mb-12">
+          <p className="text-trust-400 text-sm font-bold uppercase tracking-widest mb-4">
+            Ready to Get Started?
+          </p>
+          <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-6 leading-tight">
+            Transform Your Space <br className="hidden md:block" />
+            <span className="text-trust-400">With Anco Contracting</span>
+          </h2>
+          <p className="text-xl text-primary-300 max-w-2xl mx-auto">
+            Let our expert team bring your vision to life with professional drywall services
+            you can count on — from first quote to final finish.
+          </p>
         </div>
 
-        <div className="flex flex-col sm:flex-row gap-6 justify-center items-center">
+        {/* Features grid */}
+        <div className="grid grid-cols-2 md:grid-cols-3 gap-4 max-w-3xl mx-auto mb-14">
+          {features.map((feature, index) => {
+            const Icon = feature.icon;
+            return (
+              <div key={index} className="flex items-center gap-2.5 text-white">
+                <Icon size={18} className="text-trust-400 flex-shrink-0" />
+                <span className="text-sm font-semibold">{feature.text}</span>
+              </div>
+            );
+          })}
+        </div>
+
+        {/* CTA buttons */}
+        <div className="flex flex-col sm:flex-row gap-5 justify-center items-center mb-12">
           <a
             href="#hero"
-            className="bg-trust-600 hover:bg-trust-700 text-white px-10 py-5 rounded-lg font-bold text-xl transition-all duration-300 flex items-center gap-3 shadow-2xl hover:shadow-3xl hover:scale-105"
+            className="inline-flex items-center gap-3 bg-trust-600 hover:bg-trust-500 text-white px-10 py-5 rounded-xl font-bold text-lg transition-all duration-200 shadow-2xl hover:shadow-trust-900/50 hover:shadow-xl"
           >
             Get Your Free Quote
-            <ArrowRight size={24} />
+            <ArrowRight size={22} />
           </a>
-          
           <a
             href="tel:905-652-2353"
-            className="bg-white hover:bg-gray-100 text-gray-900 px-10 py-5 rounded-lg font-bold text-xl transition-all duration-300 flex items-center gap-3 shadow-2xl hover:shadow-3xl hover:scale-105"
+            className="inline-flex items-center gap-3 bg-white/10 hover:bg-white/20 backdrop-blur-sm text-white border border-white/25 hover:border-white/50 px-10 py-5 rounded-xl font-bold text-lg transition-all duration-200"
           >
-            <Phone size={24} />
+            <Phone size={22} />
             905-652-2353
           </a>
         </div>
 
-        <p className="text-primary-200 mt-8 text-lg">
-          Serving Woodbridge, Vaughan, Toronto, and the entire Greater Toronto Area
+        <p className="text-center text-primary-400 text-sm">
+          Serving Woodbridge · Vaughan · Toronto · Richmond Hill · Markham · Mississauga · Brampton &amp; beyond
         </p>
       </div>
 
-      {/* Decorative elements */}
-      <div className="absolute top-0 right-0 w-64 h-64 bg-trust-600/20 rounded-full blur-3xl"></div>
-      <div className="absolute bottom-0 left-0 w-96 h-96 bg-primary-600/20 rounded-full blur-3xl"></div>
+      {/* Decorative glow */}
+      <div className="absolute top-0 right-0 w-96 h-96 bg-trust-600/10 rounded-full blur-3xl pointer-events-none" />
+      <div className="absolute bottom-0 left-0 w-96 h-96 bg-primary-600/10 rounded-full blur-3xl pointer-events-none" />
     </section>
   );
 }

@@ -9,7 +9,6 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        // Drywall-inspired colors
         primary: {
           50: '#fdfcfb',
           100: '#f9f7f4',
@@ -21,8 +20,8 @@ const config: Config = {
           700: '#8a7a68',
           800: '#6b5f52',
           900: '#4a4139',
+          950: '#2a241f',
         },
-        // Blue for trust
         trust: {
           50: '#eff6ff',
           100: '#dbeafe',
@@ -34,6 +33,7 @@ const config: Config = {
           700: '#1d4ed8',
           800: '#1e40af',
           900: '#1e3a8a',
+          950: '#172554',
         },
         accent: {
           light: '#d9cbb9',
@@ -44,9 +44,11 @@ const config: Config = {
       fontFamily: {
         sans: ['Merriweather', 'Georgia', 'serif'],
       },
+      backgroundImage: {
+        'gradient-radial': 'radial-gradient(var(--tw-gradient-stops))',
+      },
     },
   },
   plugins: [],
 };
 export default config;
-
